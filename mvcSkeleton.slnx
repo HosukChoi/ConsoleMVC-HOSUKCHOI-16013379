@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="mvcSkeleton/mvcSkeleton.vcxproj" />
+  <Project Path="mvcSkeleton/mvcSkeleton.vcxproj" Id="728ca188-ea72-468e-87af-da6e9bb16850" />
 </Solution>
